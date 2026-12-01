@@ -1,8 +1,17 @@
+# Dependencies
 node_modules/
+
+# Next.js build output
 .next/
 out/
+
+# Environment variables & local databases
 .env
+.env*.local
 *.db
 *.db-journal
+*.sqlite
+
+# Uploaded media & OS files
 public/uploads/
 .DS_Store
